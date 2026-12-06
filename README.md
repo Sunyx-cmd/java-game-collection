@@ -803,7 +803,7 @@ java-game-collection/
 │  │  │  ├─ cli/                 # Main、MainMenu、HelpText
 │  │  │  ├─ core/                # ConsoleIO、Ansi、Direction、GameRecord、
 │  │  │  │                       # RecordStore、StatsService、Json、
-│  │  │  │                       # DurationText、TextAlign
+│  │  │  │                       # DurationText、TextAlign、ProjectInfo（本人编写）
 │  │  │  ├─ sokoban/             # 关卡、状态、BFS 求解、对局与菜单
 │  │  │  └─ gomoku/              # 棋盘、判胜、评估、α-β AI、对局与菜单
 │  │  └─ resources/levels/       # 关卡 .sok、索引 index.txt、预计算解 .sol
@@ -816,6 +816,10 @@ java-game-collection/
 │  ├─ TESTING.md                 # 测试策略、用例清单、实测结果
 │  ├─ IMPLEMENTATION_LOG.md      # 实施过程与问题记录
 │  ├─ REFERENCES.md              # 参考文献与引用声明
+│  ├─ AI_USAGE.md                # AI 使用与逐文件贡献状态
+│  ├─ ATTRIBUTION.md             # AI 与本人分工总表（按模块）
+│  ├─ CODE_GUIDE.md              # 小白代码导读与答辩 10 问
+│  ├─ GITHUB_UPLOAD.md           # GitHub 上传保姆级教程
 │  └─ images/                    # 真实运行截图
 └─ tools/
    └─ CaptureScreenshots.java    # 把真实控制台文本渲染为 PNG 截图

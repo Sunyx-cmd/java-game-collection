@@ -2,10 +2,11 @@
 
 > 适合第一次用 Git 的同学。全程只需要：在网页建一个空仓库 → 双击/运行一次上传脚本。
 >
-> **本机当前进度（2026-12-06）**：Git 2.56.1 已安装；本地仓库已初始化，并已整理成 **7 个分阶段提交**：
-> ① 骨架与构建脚本 → ② core 公共层 → ③ 推箱子 → ④ 五子棋 AI → ⑤ 主菜单/入口 → ⑥ 测试 → ⑦ 文档与截图。
-> 远程地址已设为 `https://github.com/Sunyx-cmd/java-game-collection.git`。
-> 因此你只需要做两件事：① 在 GitHub 网页创建空仓库 `java-game-collection`；② 运行下面的上传脚本（或 `git push`）。
+> **本机当前进度（2026-12-06）**：Git 2.56.1 已安装；本地仓库已按阶段提交并同步到 GitHub，
+> 目前共 **10 条提交**：① 骨架与构建脚本 → ② core 公共层 → ③ 推箱子 → ④ 五子棋 AI →
+> ⑤ 主菜单/入口 → ⑥ 测试 → ⑦ 文档与截图 → ⑧ ProjectInfo/分工文档 → ⑨ 截图与索引更新。
+> 远程地址：`https://github.com/Sunyx-cmd/java-game-collection.git`。
+> 后续修改代码时，按"改完 → `git add` → `git commit` → `git push`"继续迭代即可。
 > 一次 `push` 会把 7 条提交记录一起上传，GitHub 上会按顺序显示，效果就是"分着上传"。
 > 项目位置：`D:\deepseek\java-game-collection`
 
