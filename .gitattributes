@@ -1,0 +1,6 @@
+* text=auto
+*.sh  text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sok text eol=lf
+*.sol text eol=lf

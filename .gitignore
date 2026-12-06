@@ -1,0 +1,49 @@
+# ---- 构建产物 ----
+out/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.zip.tmp
+
+# ---- 运行时数据（本地存档，不进入版本库）----
+data/
+
+# ---- 测试与临时输出 ----
+.capture/
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+hs_err_pid*.log
+replay_pid*.log
+*.pid
+
+# ---- IDE / 编辑器 ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+nbproject/
+*.swp
+*.swo
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+Icon?
+
+# ---- 本地环境配置 ----
+*.local
+.env
+.env.*
