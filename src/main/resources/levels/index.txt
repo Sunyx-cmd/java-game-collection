@@ -1,0 +1,10 @@
+# 关卡文件按顺序列出；以 # 开头的行为注释。
+# 每个 .sok 文件是一关，配套 .sol 文件是 BFS 离线求出的最短解（hint 使用）。
+01-warmup.sok
+02-two-boxes.sok
+03-around-corner.sok
+04-three-up.sok
+05-direction-change.sok
+06-storage-room.sok
+07-offset-goals.sok
+08-warehouse.sok
