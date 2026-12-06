@@ -28,6 +28,7 @@ public final class TestRunner {
             EvaluatorTest.class,
             GomokuAiTest.class,
             CoordinateParserTest.class,
+            ProjectInfoTest.class,
             RecordStoreTest.class
     };
 
