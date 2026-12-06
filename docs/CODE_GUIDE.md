@@ -51,6 +51,7 @@ src/main/java/com/sunyxc/games/
 | `RecordStore` | 成绩文件的读写（损坏会自动备份重建） |
 | `StatsService` | 把记录汇总成统计报表 |
 | `TextAlign` / `DurationText` | 中文表格对齐 / 时长显示 |
+| `ProjectInfo` | 项目名、作者、学号、版本号（**本人编写**） |
 | `Level` / `LevelParser` / `LevelLibrary` | 关卡模型、文本解析、关卡列表 |
 | `SokobanState` | 推箱子局面与移动规则（核心） |
 | `SokobanSolver` | BFS 求最短解（核心） |

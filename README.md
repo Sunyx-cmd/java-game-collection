@@ -851,6 +851,7 @@ java-game-collection/
 | [docs/TESTING.md](docs/TESTING.md) | 测试策略、用例清单、运行方式与真实实测结果 |
 | [docs/IMPLEMENTATION_LOG.md](docs/IMPLEMENTATION_LOG.md) | 实施过程、遇到的问题与解决、构建与测试记录 |
 | [docs/REFERENCES.md](docs/REFERENCES.md) | 参考文献完整条目与原创性/引用声明 |
+| [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md) | **AI 与本人分工总表**：按模块标明本人编写 / AI 生成 / 网络参考 |
 | [docs/AI_USAGE.md](docs/AI_USAGE.md) | **AI 使用与作者贡献声明**：逐文件状态、如何把项目真正变成自己的 |
 | [docs/CODE_GUIDE.md](docs/CODE_GUIDE.md) | 代码导读：三条核心数据流、重点文件阅读顺序、答辩 10 问、动手练习 |
 | [docs/GITHUB_UPLOAD.md](docs/GITHUB_UPLOAD.md) | 上传 GitHub 的保姆级步骤（GitHub Desktop / Git 命令行两种方式） |
@@ -859,7 +860,7 @@ java-game-collection/
 
 ## 10. 原创性与引用声明
 
-1. **AI 使用披露（重要）**：本项目源码与文档的**初版由 AI 编程助手（DeepSeek）生成**；作者负责选题与需求、方案取舍、运行验证与审核修改。逐文件状态、贡献分级与"如何真正变成自己的项目"见 [docs/AI_USAGE.md](docs/AI_USAGE.md)。**未复制**任何开源项目、商业游戏或网络代码；参考文献仅用于理论背景。
+1. **AI 使用披露（重要）**：本项目源码与文档的**初版由 AI 编程助手（DeepSeek）生成**；作者负责选题与需求、方案取舍、运行验证与审核修改，并**亲手编写了 `core/ProjectInfo.java`**（项目名/作者/学号/版本号）。逐文件状态、贡献分级与"如何真正变成自己的项目"见 [docs/AI_USAGE.md](docs/AI_USAGE.md)，按模块的分工总表见 [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)。**未复制**任何开源项目、商业游戏或网络代码；参考文献仅用于理论背景。
 2. **零第三方依赖**：项目不包含任何第三方库、二进制包或资源文件；构建与测试只依赖 JDK，因此仓库中不存在第三方许可证文件。
 3. **关卡原创**：`src/main/resources/levels/` 下的推箱子关卡为原创设计，预计算解 `.sol` 由本项目 `SokobanSolver` 离线生成；未使用网络关卡包。
 4. **截图真实**：`docs/images/` 下的运行截图均由本项目程序真实运行输出生成；如为排版做过缩放/裁剪，不改变程序输出内容。
