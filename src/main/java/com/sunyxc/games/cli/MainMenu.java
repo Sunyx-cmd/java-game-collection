@@ -4,6 +4,7 @@
 package com.sunyxc.games.cli;
 
 import com.sunyxc.games.core.ConsoleIO;
+import com.sunyxc.games.core.ProjectInfo;
 import com.sunyxc.games.core.RecordStore;
 import com.sunyxc.games.core.StatsService;
 import com.sunyxc.games.gomoku.GomokuConsole;
@@ -88,10 +89,11 @@ public final class MainMenu {
     }
 
     private void printBanner() {
-        io.println("============================================");
-        io.println("        推箱子与五子棋");
-        io.println("        Sokoban & Gomoku");
+        io.println("====================================================");
+        io.println("                  " + ProjectInfo.PROJECT_NAME);
+        io.println("                  " + ProjectInfo.ENGLISH_NAME);
         io.println("        Java 编程期末项目 · 控制台版");
-        io.println("============================================");
+        io.println("   作者：" + ProjectInfo.authorLine() + "   版本 v" + ProjectInfo.VERSION);
+        io.println("====================================================");
     }
 }

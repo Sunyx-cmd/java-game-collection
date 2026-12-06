@@ -5,6 +5,7 @@ package com.sunyxc.games.cli;
 
 import com.sunyxc.games.core.Ansi;
 import com.sunyxc.games.core.ConsoleIO;
+import com.sunyxc.games.core.ProjectInfo;
 import com.sunyxc.games.core.RecordStore;
 import com.sunyxc.games.sokoban.LevelLibrary;
 
@@ -63,7 +64,8 @@ public final class Main {
     }
 
     private static void printUsage() {
-        System.out.println("推箱子与五子棋 —— Java 期末项目控制台版");
+        System.out.println(ProjectInfo.PROJECT_NAME + " —— " + ProjectInfo.ENGLISH_NAME);
+        System.out.println("作者：" + ProjectInfo.authorLine() + "    版本：" + ProjectInfo.VERSION);
         System.out.println();
         System.out.println("用法：java -jar java-game-collection.jar [选项]");
         System.out.println("选项：");
