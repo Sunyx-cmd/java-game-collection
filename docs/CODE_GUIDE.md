@@ -9,7 +9,7 @@
 cd D:\deepseek\java-game-collection
 build.bat compile   # 编译
 build.bat run       # 启动游戏
-build.bat test      # 跑 58 个测试
+build.bat test      # 跑 61 个测试
 ```
 
 游戏里：主菜单输入 `1` 玩推箱子，`2` 玩五子棋，`3` 看成绩，`0` 退出。

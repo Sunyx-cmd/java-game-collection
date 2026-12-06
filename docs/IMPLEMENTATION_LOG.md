@@ -10,7 +10,7 @@
 | 测试源文件 | 14 个，约 1,235 行 |
 | 开发辅助工具 | 1 个（截图渲染），约 236 行 |
 | 推箱子关卡 | 8 个（原创），每关配 1 个 BFS 预计算最短解 |
-| 单元测试用例 | 58 个，分 10 个测试类，全部通过 |
+| 单元测试用例 | 61 个，分 11 个测试类，全部通过 |
 | 第三方依赖 | 0 |
 
 ## 2. 开发里程碑
@@ -21,7 +21,7 @@
 | 2. 公共层 | `ConsoleIO`、`Direction`、手写 JSON、`RecordStore`、`StatsService`、ANSI 与对齐工具 | `com.sunyxc.games.core` |
 | 3. 推箱子 | 关卡格式与解析、不可变状态、BFS 求解器（去重 + 角落死锁剪枝）、交互与关卡菜单 | 8 关 + `.sol` 预计算解 |
 | 4. 五子棋 | 棋盘/判胜/棋型评估、Zobrist、α-β + 迭代加深 + 置换表、人机与观战流程 | 三档 AI |
-| 5. 工程化 | 自研 `TestRunner`、58 个用例、双平台构建脚本、JAR 打包、CI 工作流 | `build.ps1` / `build.sh` / `.github` |
+| 5. 工程化 | 自研 `TestRunner`、61 个用例、双平台构建脚本、JAR 打包、CI 工作流 | `build.ps1` / `build.sh` / `.github` |
 | 6. 实测与文档 | 脚本化端到端跑通、AI 基准、截图渲染、README 与 docs 全套 | `docs/images/` + 文档 |
 
 ## 3. 关键技术决策
@@ -112,7 +112,7 @@
 
 ```powershell
 build.bat compile    # 编译 35 个源文件
-build.bat test       # 58/58 通过，约 1.3 秒
+build.bat test       # 61/61 通过，约 1.2 秒
 build.bat run        # 启动游戏
 build.bat package    # 测试 + 打包 dist/java-game-collection.jar
 java -jar dist/java-game-collection.jar --help

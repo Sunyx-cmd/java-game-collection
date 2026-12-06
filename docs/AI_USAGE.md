@@ -11,7 +11,7 @@
 | 选题与需求 | 学生提出"控制台推箱子 + 五子棋 AI、中档难度、只做控制台"，其余细节由 AI 协助细化 |
 | 源码初版 | 除本人亲手编写的 `core/ProjectInfo.java`（标记 B）外，其余 49 个 Java 文件由 **AI 编程助手（DeepSeek）生成**（标记 C） |
 | 文档初版 | 由 AI 起草（README、设计、算法、测试、实施日志、参考文献） |
-| 学生已完成 | 明确选题与约束、确认功能范围、试玩验收、发现并反馈 H8 坐标 bug、决定更名与署名、**亲手编写 `core/ProjectInfo.java`**、执行构建与上传 |
+| 学生已完成 | 明确选题与约束、确认功能范围、试玩验收、发现并反馈 H8 坐标 bug、决定更名与署名、**亲手编写 `core/ProjectInfo.java` 与 `ProjectInfoTest`**、执行构建与上传 |
 | 学生待完成 | **逐文件通读、亲手修改/重写、跑通测试、能口头解释**（见第 4 节） |
 | 网络/开源代码 | **未复制**任何网络或开源项目的代码；参考文献只用于理论背景，正文中没有搬运代码 |
 | 第三方依赖 | 无（只用 JDK 标准库） |
@@ -77,7 +77,7 @@
 | `gomoku/GomokuGame.java` | C | B |
 | `gomoku/GomokuConsole.java` | C | B |
 | `test/Test.java`、`Assert.java`、`TestRunner.java` | C | B |
-| `test/*Test.java`（10 个测试类） | C | B |
+| **`test/ProjectInfoTest.java`** | **B（本人编写）** | 已达成 |
 | 构建脚本、关卡、`.sol` | C | B（至少能解释） |
 
 ## 4. 如何把它变成"你自己的项目"（推荐路线）
@@ -86,7 +86,7 @@
 
 ```powershell
 cd D:\deepseek\java-game-collection
-build.bat test     # 应该看到 58/58 通过
+build.bat test     # 应该看到 61/61 通过
 build.bat run      # 玩一局推箱子、一局五子棋
 ```
 

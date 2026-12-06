@@ -32,7 +32,7 @@
 | `sokoban/`（关卡、状态机、BFS 求解、交互） | C | AI 生成初版；关卡为原创设计，`.sol` 由本项目求解器生成 |
 | `gomoku/`（棋盘、判胜、评估、α-β AI、坐标解析） | C | AI 生成初版；其中坐标 bug 由本人试玩发现并反馈修复 |
 | `cli/`（`Main`、`MainMenu`、`HelpText`） | C | AI 生成初版；启动横幅/帮助接入 `ProjectInfo` |
-| `src/test/`（测试框架 + 58 个用例） | C | AI 生成初版，本人执行并确认 58/58 通过 |
+| `src/test/`（测试框架 + 61 个用例） | B/C | 测试框架与其余用例为 AI 生成；`ProjectInfoTest` 3 个用例由**本人编写**，全部用例已运行确认 61/61 通过 |
 | `src/main/resources/levels/`（8 关 + 索引 + 预计算解） | C | 关卡由 AI 原创设计；解由 `SokobanSolver` 离线生成 |
 | 构建脚本（`build.ps1`/`build.bat`/`build.sh`/`run.*`）与 CI | C | AI 生成初版，本人实际执行构建/上传 |
 | `docs/`（README、设计、算法、测试、实施日志、参考文献、代码导读、上传教程） | C | AI 起草，本人审核；本文档与 `AI_USAGE.md` 由本人确认 |
@@ -45,7 +45,8 @@
 3. **发现真实 bug**：输入 `H8` 却落到 `G8`，反馈后由 AI 定位"字母列多减 1"的缺陷并修复；新增 4 个回归测试（`CoordinateParserTest`）。
 4. **项目更名**：把原"金羽游戏集合"改为更朴素的"推箱子与五子棋"，作者署名改为 `순위에신`，并同步包名 `com.sunyxc.games`。
 5. **亲手编写代码**：`core/ProjectInfo.java`（见第 3 节，文件头已标注"本人独立编写"）。
-6. **审核与提交**：运行 `build.bat test`（58/58 通过）、审核 README/文档、执行 Git 提交并在 GitHub 上传。
+6. **编写单元测试**：为 `ProjectInfo` 编写 3 个单元测试（`ProjectInfoTest`）。
+7. **审核与提交**：运行 `build.bat test`（61/61 通过）、审核 README/文档、执行 Git 提交并在 GitHub 上传。
 
 ## 5. AI 的具体使用方式
 

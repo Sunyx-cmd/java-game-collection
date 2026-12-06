@@ -605,7 +605,7 @@ public String readLine() {
 
 ### 4.10 自研测试框架
 
-项目不依赖 JUnit：`@Test` 注解标记测试方法，`TestRunner` 用反射收集并执行，`Assert` 提供 `assertEquals` / `assertTrue` / `assertFalse` / `assertNull` / `assertThrows` 等断言，输出 PASS/FAIL 与耗时，任一失败则以非零退出码结束。测试套件包含 10 个测试类、共 58 个用例，实测全部通过，覆盖方向、JSON、关卡解析、状态移动、BFS 解回放、判胜、评估序、AI 必杀/必堵、记录持久化与损坏恢复等（详见 [docs/TESTING.md](docs/TESTING.md)）。
+项目不依赖 JUnit：`@Test` 注解标记测试方法，`TestRunner` 用反射收集并执行，`Assert` 提供 `assertEquals` / `assertTrue` / `assertFalse` / `assertNull` / `assertThrows` 等断言，输出 PASS/FAIL 与耗时，任一失败则以非零退出码结束。测试套件包含 11 个测试类、共 61 个用例，实测全部通过，覆盖方向、JSON、关卡解析、状态移动、BFS 解回放、判胜、评估序、AI 必杀/必堵、记录持久化与损坏恢复等（详见 [docs/TESTING.md](docs/TESTING.md)）。
 
 ## 5. 程序运行与结果
 
@@ -725,7 +725,7 @@ macOS / Linux：
 4. **持久化**：`RecordStoreTest` 验证 JSON 读写往返、损坏文件备份恢复与统计报表；`JsonTest` 单独覆盖 JSON 解析/转义边界。
 5. **端到端脚本**：用管道输入跑完整菜单流程，检查无异常、退出码为 0、记录文件正确生成（详见 [docs/TESTING.md](docs/TESTING.md)）。
 
-实测：10 个测试类、58 个用例全部通过，总耗时约 1.2 秒（详见 [docs/TESTING.md](docs/TESTING.md) 第 4 节）。
+实测：11 个测试类、61 个用例全部通过，总耗时约 1.2 秒（详见 [docs/TESTING.md](docs/TESTING.md) 第 4 节）。
 
 ### 6.2 实测量级与性能讨论
 
@@ -733,7 +733,7 @@ macOS / Linux：
 
 | 项目 | 实测结果 |
 |---|---|
-| 单元测试 | 10 个测试类、58 个用例，58/58 通过，总耗时约 1.2 秒 |
+| 单元测试 | 11 个测试类、61 个用例，61/61 通过，总耗时约 1.2 秒 |
 | 推箱子 BFS | 8 关最短步数 2 / 10 / 7 / 17 / 15 / 16 / 23 / 36；最难的第 7 关约 35 万状态、0.5 秒 |
 | 求解器基准 | 8 关 × 3 次，平均约 200 ms/次、平均访问约 8.9 万状态 |
 | 五子棋 AI | HARD(黑) 对 EASY 3:0（平均 236 ms/手、平均完成深度 5）；HARD(黑) 对 NORMAL 2:0（平均 342 ms/手）；NORMAL 对 EASY 3:0；颜色互换时 HARD 执白 24 手战胜 NORMAL 执黑 |
