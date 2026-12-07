@@ -83,7 +83,7 @@ java-game-collection/
 
 | 类 | 职责 |
 |---|---|
-| `Main` | 入口：参数解析（`--no-color`、`--data-dir=`、`--help`）、装配、异常兜底 |
+| `Main` | 入口：参数解析（`--no-color`、`--data-dir=`、`--version`、`--help`）、装配、异常兜底 |
 | `MainMenu` | 主菜单：推箱子 / 五子棋 / 统计 / 说明 / 退出；玩家名；非法输入与 EOF |
 | `HelpText` | 帮助文本（规则、命令、坐标、难度说明） |
 

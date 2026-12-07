@@ -33,6 +33,10 @@ public final class Main {
             } else if ("--help".equals(arg) || "-h".equals(arg)) {
                 printUsage();
                 return;
+            } else if ("--version".equals(arg) || "-V".equals(arg)) {
+                System.out.println(ProjectInfo.versionLine());
+                System.out.println("作者：" + ProjectInfo.authorLine());
+                return;
             } else if (arg.startsWith("--data-dir=")) {
                 dataDirectory = arg.substring("--data-dir=".length());
                 if (dataDirectory.isEmpty()) {
@@ -72,6 +76,7 @@ public final class Main {
         System.out.println("  --no-color        关闭 ANSI 颜色（重定向输出时自动关闭）");
         System.out.println("  --data-dir=<目录>  指定成绩记录目录（默认 ./data）");
         System.out.println("  -h, --help        显示本帮助并退出");
+        System.out.println("  --version, -V     显示版本号并退出");
         System.out.println();
         System.out.println("也可以不打包，直接运行：");
         System.out.println("  java -cp out/main com.sunyxc.games.cli.Main");
