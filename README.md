@@ -856,6 +856,7 @@ java-game-collection/
 | [docs/TESTING.md](docs/TESTING.md) | 测试策略、用例清单、运行方式与真实实测结果 |
 | [docs/IMPLEMENTATION_LOG.md](docs/IMPLEMENTATION_LOG.md) | 实施过程、遇到的问题与解决、构建与测试记录 |
 | [docs/REFERENCES.md](docs/REFERENCES.md) | 参考文献完整条目与原创性/引用声明 |
+| [docs/FINAL_CHECKLIST.md](docs/FINAL_CHECKLIST.md) | **最终验收清单**：构建运行方式、验收结果、功能清单、提交说明 |
 | [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md) | **AI 与本人分工总表**：按模块标明本人编写 / AI 生成 / 网络参考 |
 | [docs/AI_USAGE.md](docs/AI_USAGE.md) | **AI 使用与作者贡献声明**：逐文件状态、如何把项目真正变成自己的 |
 | [docs/CODE_GUIDE.md](docs/CODE_GUIDE.md) | 代码导读：三条核心数据流、重点文件阅读顺序、答辩 10 问、动手练习 |
