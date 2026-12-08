@@ -49,7 +49,7 @@ cd java-game-collection
 | 端到端实测 | 主菜单、推箱子通关、五子棋人机/观战、成绩统计均正常，退出码 0 |
 | GitHub Actions | Linux + Windows 双平台自动构建通过 |
 | 截图 | `docs/images/` 下 6 张截图均为真实运行输出渲染 |
-| 协作规范 | 13 条分阶段提交；AI 与本人分工见 `docs/ATTRIBUTION.md` |
+| 协作规范 | 分阶段提交记录完整；AI 与本人分工见 `docs/ATTRIBUTION.md` |
 
 ## 4. 功能清单
 
